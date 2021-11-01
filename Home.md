@@ -1,4 +1,4 @@
-# Welcome to the HAN-Interface project decsription
+# Welcome to the HAN-Interface project 
 
 This project implements an interface (software & hardware) to the smart electricity meters of the manufactures "KAIFA" and "Honeywell". It uses the HAN ("home area network") interface to read the various registers of the meter. The decoded data can be output via MQTT protocol or via two [S0-Interfaces](https://de.wikipedia.org/wiki/S0-Schnittstelle)
 
