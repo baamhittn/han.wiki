@@ -11,7 +11,7 @@ The implementation is based upon the description of the ["technische Beschreibun
 ## Hardware
 
 The hardware platform is build around an ESP32-µC, uses am M-Bus-Interface-IC, a DC-DC converter, some LEDs and and two outputs. 
-The application firmware is written in C and uses the [ESP-SDK](https://www.espressif.com/en/products/software/esp-sdk/overview) by Espressif Systems.
+
 
 ### connectors
 * RJ12 Interface for connection to HAN-connector (RJ12) of the meter
@@ -40,6 +40,9 @@ The PCB (and schematic) was designed using KICAD and was manufactured at an PCB-
 </p>
 
 ## Software
+
+The application firmware is written in C and uses the [ESP-SDK](https://www.espressif.com/en/products/software/esp-sdk/overview) by Espressif Systems.
+The firmware is a proof of concept - quite a bit of work has to be done to finish the code.
 
 ***
 
