@@ -3,6 +3,7 @@
 This project implements an interface (software & hardware) to smart meters. 
 
 ## Introduction
+This Project follow the description of the ["technische Beschreibung der Kundenschnittstelle"](https://www.salzburgnetz.at/content/dam/salzburgnetz/dokumente/stromnetz/Technische-Beschreibung-Kundenschnittstelle.pdf) by the Salzburg AG
 
 ## Hardware
 
