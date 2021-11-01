@@ -41,8 +41,11 @@ The PCB (and schematic) was designed using KICAD and was manufactured at an PCB-
 
 ## Software
 
-The application firmware is written in C and uses the [ESP-SDK](https://www.espressif.com/en/products/software/esp-sdk/overview) by Espressif Systems.
-The firmware is a proof of concept - quite a bit of work has to be done to finish the code.
+The application firmware is written in C and uses the [ESP-SDK](https://www.espressif.com/en/products/software/esp-sdk/overview) by Espressif Systems. The code parses the PDU from the M-BUS-Interface an decodes and decrypt the payload. At this point the read data can be sent as a Json-object using the MQTT-protocol-implentation or just be ouput on the serial port.  
+To consider:
+* Coding is not my daily work - please be indulgent for this work although
+* the firmware is a proof of concept and does it job as aspected but 
+* quite a bit of work has to be done to finish the code.
 
 ***
 
