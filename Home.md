@@ -24,7 +24,7 @@ _"In order to maintain correct operation of the bus in case of a short circuit o
 This maximum rating is used to power the PCB. 
 
 ### schematic
-The schematic is no rocket sciences and was designed straight forward based upon the application schematics of the various parts.
+The schematic is no rocket science and was designed straight forward based upon the application schematics of the various parts.
 
 ### PCB
 The PCB (and schematic) was designed using KICAD and was manufactured at an PCB-Board-House. Because of some parts (ESP32-Module) a reflow-oven was used to put together the circuit. Here are two photos of the populated pcb: 
