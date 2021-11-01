@@ -6,7 +6,7 @@ This project implements an interface (software & hardware) to smart meters.
 
 ## Hardware
 
-<img src="https://github.com/baamhittn/han/blob/main/wiki/platine.jpg" width="50%" height="50%">
+<img src="https://github.com/baamhittn/han/blob/main/wiki/pcb.jpg" width="50%" height="50%">
 
 ## Software
 
